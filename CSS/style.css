@@ -1,0 +1,85 @@
+/* imported fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap');
+body{
+    font-family: 'Roboto', sans-serif;
+}
+.homebody{
+    background-color: black;    
+}
+nav{
+    justify-content: left;
+    background-color: darkblue;
+    margin: 0;
+    top: 0;
+    color: white;
+}
+.aboutearth{
+    color: white;
+}
+h2{
+    color: black;
+}
+footer{
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    margin-top: 20px;
+}
+p{
+    color: white;
+}
+.navbar{
+    background-color: white;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    margin-bottom: 50px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+}
+.africa{
+    display: flex;
+    color: black;
+}
+.fun-facts{
+    display: flex;
+    color: black;
+    justify-content: right;
+}
+
+.Asia{
+    display: flex;
+    color: black;
+}
+.funfacts-asia{
+    color: black;
+    display: flex;
+    justify-content: right;
+}
+.europe{
+    display: flex;
+    color: black;
+}
+.funfact-europe{
+    color: black;
+    display: flex;
+    justify-content: right;
+}
+.northamerica{
+    display: flex;
+    color: black;
+}
+.NA-FUNFACTS{
+    color: black;
+    display: flex;
+    justify-content: right;
+}
+.continent{
+    background-color: whitesmoke;
+}
